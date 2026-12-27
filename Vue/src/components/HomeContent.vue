@@ -20,7 +20,7 @@
 </template>
 
 <script setup lang="ts">
-import 'devextreme/dist/css/dx.fluent.blue.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 import Note, { type NoteInfo } from './Note.vue';
 import { ref } from 'vue';
 

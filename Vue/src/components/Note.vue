@@ -22,7 +22,7 @@
 </template>
 
 <script setup lang="ts">
-import 'devextreme/dist/css/dx.fluent.blue.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 import { DxDraggable, type DxDraggableTypes } from 'devextreme-vue/draggable';
 import { ref } from 'vue';
 
