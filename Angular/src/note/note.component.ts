@@ -1,5 +1,6 @@
-import { Component, input, model, ChangeDetectionStrategy } from '@angular/core';
-import { DxDraggableModule, type DxDraggableTypes } from 'devextreme-angular/ui/draggable';
+import { Component, input, model } from '@angular/core';
+import { DxDraggableModule } from 'devextreme-angular';
+import type { DxDraggableTypes } from 'devextreme-angular/ui/draggable';
 
 export interface NoteInfo {
   id: string;
@@ -11,7 +12,6 @@ export interface NoteInfo {
   selector: 'note',
   imports: [DxDraggableModule],
   templateUrl: './note.component.html',
-  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['../app/app.component.scss'],
 })
 export class NoteComponent {
