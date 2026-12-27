@@ -2,7 +2,7 @@ import { useCallback, useRef, useState } from 'react';
 import Note from './components/Note/Note.tsx';
 import { type NoteInfo } from './components/Note/Note.types.tsx';
 
-import 'devextreme/dist/css/dx.fluent.blue.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 import './App.css';
 
 const notes: NoteInfo[] = [
@@ -41,7 +41,7 @@ function App(): JSX.Element {
   }, []);
 
   return (
-    <div className="demo-container dx-theme-fluent-typography">
+    <div className="demo-container dx-theme-fluent-next-typography">
       <div className="boundary-text">Dragging Boundary</div>
       <div className="board">
         {notes.map((note) => (
